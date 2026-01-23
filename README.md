@@ -1,5 +1,9 @@
 # Real-Time ASL Fingerspelling Classifier
 
+https://github.com/user-attachments/assets/37f086e4-79a4-4af8-9e55-ed28d30dbe45
+
+
+
 A high-performance computer vision pipeline designed to translate American Sign Language (ASL) fingerspelling into English text in real-time. This project utilizes a **Temporal Convolutional Network (TCN)** with a **Multi-Head Attention** mechanism to recognize complex gestures with high accuracy and low latency.
 
 ## 🚀 Features
